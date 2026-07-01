@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaMind AI — Your Second Mind for Better Thinking</title>
+  <meta name="description" content="NovaMind AI is a thinking partner that helps you connect ideas, summarize research, organize knowledge, and think more clearly." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="loader-screen" class="loader-mask" aria-hidden="true">
+    <div class="loader-spinner"></div>
+    <p class="loader-text">Initializing Cognitive Workspace...</p>
+  </div>
+
+  <div class="reading-progress-track" aria-hidden="true">
+    <div id="reading-progress-fill" class="reading-progress-fill"></div>
+  </div>
+
+  <header class="site-header" id="header-sticky">
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#top" class="nav__logo" id="logo-link">
+        <span class="nav__logo-mark" aria-hidden="true">N</span>
+        NovaMind
+      </a>
+
+      <ul class="nav__links" id="nav-menu">
+        <li><a href="#capabilities" class="nav-link-item">Thinking</a></li>
+        <li><a href="#how-it-works" class="nav-link-item">Knowledge Workflow</a></li>
+        <li><a href="#transformation" class="nav-link-item">Before vs After</a></li>
+        <li><a href="#showcase" class="nav-link-item">Product</a></li>
+        <li><a href="#pricing" class="nav-link-item">Pricing</a></li>
+        <li><a href="#faq" class="nav-link-item">FAQ</a></li>
+      </ul>
+
+      <div class="nav__controls">
+        <button id="theme-switcher" class="theme-btn" aria-label="Toggle system color display theme profile" title="Toggle Theme">
+          <span class="theme-icon-slot">🌙</span>
+        </button>
+        <a href="#contact" class="btn btn--primary nav__cta">Start thinking clearly</a>
+        
+        <button id="mobile-nav-toggle" class="hamburger-menu" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle structural visibility navigation menu layout menu bar display">
+          <span class="bar-line"></span>
+          <span class="bar-line"></span>
+          <span class="bar-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <aside class="tip-of-day" aria-label="Daily Knowledge Optimization Vector Matrix Notification Banner">
+    <div class="tip-container">
+      <span class="tip-pill">Tip of the day</span>
+      <p id="dynamic-tip-target" class="tip-message">Loading optimized architectural thinking strategy blueprint...</p>
+    </div>
+  </aside>
+
+  <main id="top">
+
+    <section class="hero scroll-reveal" aria-label="Introduction Overview System">
+      <div class="hero__content">
+        <p class="eyebrow">A second mind, not a chatbot</p>
+        <h1 class="hero__headline"><span id="typewriter-text-target"></span></h1>
+        <p class="hero__subtext">
+          NovaMind helps you connect scattered ideas, summarize dense research, and organize
+          knowledge into something you can actually think with — calmly, clearly, on your terms.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary ripple-trigger">Start thinking clearly</a>
+          <a href="#showcase" class="btn btn--ghost ripple-trigger">See it in action</a>
+        </div>
+        <p class="hero__trust">
+          <span class="hero__trust-dot" aria-hidden="true"></span>
+          Trusted by researchers, students, and writers at 40+ universities
+        </p>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <div class="notebook">
+          <div class="notebook__header">
+            <span class="notebook__dot"></span>
+            <span class="notebook__dot"></span>
+            <span class="notebook__dot"></span>
+            <span class="notebook__title">Research Notebook</span>
+          </div>
+          <div class="notebook__body">
+            <div class="notebook__line--label">Active Thesis Paper Content Vector Space Block</div>
+            <div class="notebook__line">"The emergence of <span class="highlight">interconnected cognitive workflows</span> bridges the gap between structured databases and intuitive, non-linear brainstorming ecosystems."</div>
+            <div class="sticky-note sticky-note--amber">
+              💡 Core Synthesis: Learning isn't about memorization; it's mapping structural pathways across separate disciplines.
+            </div>
+            <div class="notebook__tag-row">
+              <span class="tag">#Cognition</span>
+              <span class="tag">#Epistemology</span>
+              <span class="tag">#UX</span>
+            </div>
+          </div>
+        </div>
+        <div class="badge-float">
+          <span class="badge-float__icon">✨</span> Smart Insight Generated
+        </div>
+      </div>
+    </section>
+
+    <section class="proof scroll-reveal" aria-label="Platform Impact Quantitative Statistics Matrices">
+      <div class="proof__grid">
+        <article class="stat-card">
+          <div class="stat-card__number counter-trigger" data-target-value="50000">0</div>
+          <div class="stat-card__label">Ideas Organized</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-card__number counter-trigger" data-target-value="98" data-suffix="%">0</div>
+          <div class="stat-card__label">User Satisfaction</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-card__number counter-trigger" data-target-value="120">0</div>
+          <div class="stat-card__label">Research Teams</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-card__number counter-trigger" data-target-value="1000000">0</div>
+          <div class="stat-card__label">Knowledge Connections</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="transformation" class="transform scroll-reveal">
+      <div class="section-head">
+        <p class="eyebrow">The Evolution of Organization</p>
+        <h2>Ditch the Information Chaos</h2>
+        <p class="section-head__sub">See how NovaMind transforms raw, overwhelming data streams into meaningful architectural mastery.</p>
+      </div>
+      <div class="transform__grid">
+        <article class="transform__card transform__card--before">
+          <h3 class="transform__title">Before NovaMind</h3>
+          <ul class="transform__list">
+            <li>Scattered text documents across multiple open desktop folders</li>
+            <li>Inability to trace where a specific quote or reference originated</li>
+            <li>Information overload leading to friction and creative blocks</li>
+            <li>Linear notes that hide deep patterns and implicit insights</li>
+          </ul>
+        </article>
+        <article class="transform__card transform__card--after">
+          <h3 class="transform__title">After NovaMind</h3>
+          <ul class="transform__list">
+            <li>A single, coherent web of fully connected multi-disciplinary concepts</li>
+            <li>Bi-directional linking that preserves absolute traceability</li>
+            <li>A calm, distraction-free environment tailored for deep, focus sessions</li>
+            <li>AI surfaces implicit connections directly in your sidebar automatically</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="capabilities" class="capabilities scroll-reveal">
+      <div class="section-head">
+        <p class="eyebrow">Core Features Matrix</p>
+        <h2>Thinking Capabilities</h2>
+        <p class="section-head__sub">An engine built explicitly to augment how you capture, parse, and communicate concepts.</p>
+      </div>
+      <div class="capabilities__grid">
+        <article class="capability-card">
+          <div class="capability-card__icon" aria-hidden="true">📝</div>
+          <h3>Bi-Directional Context</h3>
+          <p>Links cards back-and-forth dynamically. Finding one idea automatically leads you back to where it was born.</p>
+        </article>
+        <article class="capability-card">
+          <div class="capability-card__icon" aria-hidden="true">🧠</div>
+          <h3>Semantic Graph Mapping</h3>
+          <p>Generates real-time, interactive relational spatial networks of notes to bypass static directory structures.</p>
+        </article>
+        <article class="capability-card">
+          <div class="capability-card__icon" aria-hidden="true">⚡</div>
+          <h3>Smart Synthesis</h3>
+          <p>Condenses 50-page technical research papers down into functional bullet systems while keeping primary citations intact.</p>
+        </article>
+        <article class="capability-card">
+          <div class="capability-card__icon" aria-hidden="true">🎨</div>
+          <h3>Knowledge Distillation</h3>
+          <p>Extracts latent themes out of rough transcripts and brain dumps instantly to isolate clear project plans.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="process scroll-reveal">
+      <div class="section-head">
+        <p class="eyebrow">The Engine</p>
+        <h2>Knowledge Workflow</h2>
+        <p class="section-head__sub">Follow our four-stage structural loop engineered to maximize clarity and minimize overhead.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline__step">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <h3>1. Capture Ideas</h3>
+          <p>Funnel voice notes, long PDFs, images, and quick links directly into your processing queue effortlessly.</p>
+        </div>
+        <div class="timeline__step">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <h3>2. Connect Knowledge</h3>
+          <p>Watch our context engine map links automatically based on topic overlap and conceptual affinity.</p>
+        </div>
+        <div class="timeline__step">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <h3>3. Generate Insights</h3>
+          <p>Query your system to discover completely unforeseen intersections across distinct study files.</p>
+        </div>
+        <div class="timeline__step">
+          <div class="timeline__marker" aria-hidden="true"></div>
+          <h3>4. Better Decisions</h3>
+          <p>Produce clear, structural deliverables backed by data you can trace completely to the source.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="showcase" class="showcase scroll-reveal">
+      <div class="section-head">
+        <p class="eyebrow">Workspace Environment Sandbox</p>
+        <h2>The Premium Desktop Interface Layout</h2>
+        <p class="section-head__sub">A beautiful native UI mockup constructed using semantic, fluid CSS grids.</p>
+      </div>
+      <div class="dashboard" aria-label="NovaMind Application Environment Interface Mockup View Sandbox">
+        <aside class="dashboard__sidebar">
+          <div class="dashboard__brand">NovaMind App Platform</div>
+          <nav aria-label="App Environment internal navigation controls">
+            <div class="dashboard__nav-item dashboard__nav-item--active">📚 Research Notes</div>
+            <div class="dashboard__nav-item">🕸️ Knowledge Graph</div>
+            <div class="dashboard__nav-item">📥 Inbox Streams</div>
+            <div class="dashboard__nav-item">⚙️ Core Workspace Settings</div>
+          </nav>
+        </aside>
+        <div class="dashboard__main">
+          <div class="dashboard__row">
+            <article class="panel">
+              <div class="panel__label">Active Workspace Node System Tracking</div>
+              <p class="panel__text">"Exploring cross-disciplinary paradigms between systemic architecture design patterns and semantic human interactions."</p>
+              <button class="btn-copy-code" data-clipboard-text="Exploring cross-disciplinary paradigms between systemic architecture design patterns and semantic human interactions." aria-label="Copy active workspace node text copy content code">Copy Card Content Clipboard</button>
+              <span class="pill">Synthesized from 12 separate source PDFs</span>
+            </article>
+            <article class="panel">
+              <div class="panel__label">Live Knowledge Graph Matrix Core Rendering</div>
+              <div class="graph" aria-hidden="true">
+                <svg class="graph__lines">
+                  <line x1="20%" y1="30%" x2="50%" y2="60%" />
+                  <line x1="50%" y1="60%" x2="80%" y2="20%" />
+                  <line x1="50%" y1="60%" x2="40%" y2="85%" />
+                </svg>
+                <div class="graph__node graph__node--lg" style="--x: 50%; --y: 60%;"></div>
+                <div class="graph__node" style="--x: 20%; --y: 30%;"></div>
+                <div class="graph__node--sm" style="--x: 80%; --y: 20%;"></div>
+                <div class="graph__node" style="--x: 40%; --y: 85%;"></div>
+              </div>
+            </article>
+          </div>
+          <div class="dashboard__row">
+            <article class="panel">
+              <div class="panel__label">Smart Summary Distillation Log</div>
+              <p class="panel__text" style="font-size:0.8rem;">Core patterns emphasize reduced cognitive friction across computing layouts.</p>
+            </article>
+            <article class="panel">
+              <div class="panel__label">Progress Vector Tracking Widget</div>
+              <p class="panel__text" style="font-size:1.1rem; font-weight:700; margin-bottom:0.3rem;">84% Mastery</p>
+              <div class="progress-bar"><span class="progress-bar__fill" style="--w: 84%;"></span></div>
+            </article>
+            <article class="panel">
+              <div class="panel__label">Productivity Activity Streams Matrix</div>
+              <p class="panel__text" style="font-size:0.8rem;">⚡ 42 connections mapped across files today.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials scroll-reveal">
+      <div class="section-head">
+        <p class="eyebrow">User Praise Verification Logs</p>
+        <h2>Loved By Real Knowledge Workers</h2>
+        <p class="section-head__sub">Discover how researchers and digital curators optimized their mental execution workflows cleanly.</p>
+      </div>
+      <div class="testimonials__grid">
+        <article class="testimonial-card">
+          <p class="testimonial-card__quote">"NovaMind fundamentally reconstructed my entire thesis methodology. Connecting distinct conceptual paradigms across 400 papers used to be impossible. Now it takes seconds."</p>
+          <div class="testimonial-card__person">
+            <div class="avatar">AM</div>
+            <div>
+              <div class="testimonial-card__name">Dr. Aris Thorne</div>
+              <div class="testimonial-card__role">Neuroscience Researcher, Stanford</div>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <p class="testimonial-card__quote">"I've moved all my complex project architectures away from traditional linear document systems. The knowledge graph reveals hidden connections I completely missed."</p>
+          <div class="testimonial-card__person">
+            <div class="avatar">EB</div>
+            <div>
+              <div class="testimonial-card__name">Elena Rostova</div>
+              <div class="testimonial-card__role">Lead Product Strategist</div>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <p class="testimonial-card__quote">"The distraction-free typography system paired with markdown linking lets me perform deep writing sessions without getting pulled into endless nested submenus."</p>
+          <div class="testimonial-card__person">
+            <div class="avatar">JL</div>
+            <div>
+              <div class="testimonial-card__name">Julian Vance</div>
+              <div class="testimonial-card__role">Technical Essayist & Curator</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing scroll-reveal">
+      <div class="section-head">
+        <p class="eyebrow">Flexible Operational Scalability Frameworks</p>
+        <h2>Transparent Pricing Tiers System</h2>
+        <p class="section-head__sub">No hidden platform processing caps. Choose a framework built directly to support your volume tier.</p>
+      </div>
+      <div class="pricing__grid">
+        <article class="price-card">
+          <h3 class="price-card__name">Curator Tier Plan</h3>
+          <div class="price-card__price">$0 <span>/ forever space</span></div>
+          <p class="price-card__desc">Ideal for students looking to map foundational knowledge graphs.</p>
+          <ul class="price-card__list">
+            <li>Up to 500 semantic notes</li>
+            <li>Basic bi-directional graph visualizations</li>
+            <li>Local markdown directory exports</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline ripple-trigger">Deploy Free Account Layout</a>
+        </article>
+        <article class="price-card price-card--highlighted">
+          <span class="price-card__badge">Most Popular Framework Tier</span>
+          <h3 class="price-card__name">Synthesist Plan Engine</h3>
+          <div class="price-card__price">$12 <span>/ monthly billing cycle</span></div>
+          <p class="price-card__desc">Engineered for professionals managing dense project spaces.</p>
+          <ul class="price-card__list">
+            <li>Infinite context nodes and bi-directional cards</li>
+            <li>Advanced spatial machine theme processing algorithms</li>
+            <li>Real-time cloud database syncing across 5 nodes</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary ripple-trigger" style="width:100%; margin-top:1.5rem;">Initialize Synthesist Tier</a>
+        </article>
+        <article class="price-card">
+          <h3 class="price-card__name">Enterprise Lab Matrix</h3>
+          <div class="price-card__price">$39 <span>/ monthly deployment cost</span></div>
+          <p class="price-card__desc">Built for enterprise-grade research and collaborative spaces.</p>
+          <ul class="price-card__list">
+            <li>Shared collaborative workspace node graphs</li>
+            <li>Custom priority data processing access</li>
+            <li>Dedicated enterprise compliance data locks</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline ripple-trigger">Contact System Architecture Matrix</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="faq scroll-reveal">
+      <div class="section-head">
+        <p class="eyebrow">Common Enquiries Gateway</p>
+        <h2>Frequently Answered Mechanics</h2>
+        <div class="faq-search-wrapper">
+          <label for="faq-search-input" class="visually-hidden">Filter frequently asked structural platform logic queries inside workspace rows</label>
+          <input type="text" id="faq-search-input" class="faq-search-field" placeholder="Search across core technical FAQ items..." />
+        </div>
+      </div>
+      
+      <div class="faq-accordion-group" id="accordion-root-group">
+        <div class="faq-wrapper-card" data-search-terms="secure private protection encryption safety keys cloud server">
+          <button class="accordion-header" aria-expanded="false" aria-controls="faq-ans-1">
+            <span>How does NovaMind safely secure private research notes?</span>
+            <span class="accordion-indicator-icon" aria-hidden="true"></span>
+          </button>
+          <div id="faq-ans-1" class="accordion-panel-content" aria-hidden="true">
+            <div class="panel-inner-text">
+              Every dynamic entity is fully serialized using client-side cryptographic keys before reaching sync servers. Your knowledge maps are unreadable by third parties, ensuring total intellectual property protection.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-wrapper-card" data-search-terms="import existing directories markdown apps import batch folders files parsing logic text">
+          <button class="accordion-header" aria-expanded="false" aria-controls="faq-ans-2">
+            <span>Can I import existing directories from standard markdown apps?</span>
+            <span class="accordion-indicator-icon" aria-hidden="true"></span>
+          </button>
+          <div id="faq-ans-2" class="accordion-panel-content" aria-hidden="true">
+            <div class="panel-inner-text">
+              Yes. Our data management system provides seamless batch file parsing for raw markdown collections, preserving structural folder nesting and relative linking logic perfectly.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-wrapper-card" data-search-terms="connection online internet network local first offline access processing database synchronization">
+          <button class="accordion-header" aria-expanded="false" aria-controls="faq-ans-3">
+            <span>Does the system require an active internet connection to run?</span>
+            <span class="accordion-indicator-icon" aria-hidden="true"></span>
+          </button>
+          <div id="faq-ans-3" class="accordion-panel-content" aria-hidden="true">
+            <div class="panel-inner-text">
+              NovaMind works local-first. You can create notes, map link systems, and browse deep visual graph connections completely offline. Changes sync whenever your machine registers a secure server gateway connection.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact scroll-reveal">
+      <div class="contact__grid">
+        <div>
+          <h2>Let's Refine Your Cognitive Architecture Space</h2>
+          <p class="contact__desc">Have specific platform integration questions? Reach out directly to speak with an optimization specialist.</p>
+          <dl class="contact__details">
+            <dt>Office Laboratory Hours</dt>
+            <dd>Monday – Friday, 09:00 – 18:00 GMT</dd>
+            <dt>Digital Correspondence Address</dt>
+            <dd>systems@novamind.io</dd>
+          </dl>
+          
+          <div class="newsletter" style="margin-top: 2rem;">
+            <label class="newsletter__label" for="newsletter-email">Subscribe to our weekly design methodology news logs</label>
+            <form id="newsletter-form" class="newsletter__row" novalidate>
+              <div class="input-validate-field-wrapper">
+                <input type="email" id="newsletter-email" class="form-input-node" placeholder="enter your email address..." required />
+                <span id="newsletter-error-log" class="field-error-feedback-msg" aria-live="polite"></span>
+              </div>
+              <button type="submit" class="btn btn--primary ripple-trigger">Subscribe</button>
+            </form>
+            <div id="newsletter-toast-success" class="form-feedback-toast toast-success-state" aria-live="assertive"></div>
+          </div>
+        </div>
+
+        <form id="contact-portal-form" class="contact-form" novalidate>
+          <div id="contact-global-status-toast" class="form-feedback-toast" aria-live="assertive"></div>
+          
+          <div class="form-field">
+            <label for="contact-name">Full Identification Name</label>
+            <input type="text" id="contact-name" class="form-input-node" placeholder="John Doe" required />
+            <span id="name-error-log" class="field-error-feedback-msg" aria-live="polite"></span>
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Secure Communication Email</label>
+            <input type="email" id="contact-email" class="form-input-node" placeholder="john@example.com" required />
+            <span id="email-error-log" class="field-error-feedback-msg" aria-live="polite"></span>
+          </div>
+          <div class="form-field">
+            <label for="contact-message">Inquiry Structural Message Payload</label>
+            <textarea id="contact-message" class="form-input-node" rows="5" placeholder="Detail your data workflow challenges..." required></textarea>
+            <span id="message-error-log" class="field-error-feedback-msg" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn--primary contact-form__submit ripple-trigger">Dispatch Form Transmission Log</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <button id="scroll-to-top-btn" class="back-top-trigger" aria-label="Scroll back layout environment array to primary landing header" title="Back To Top">
+    <span class="back-top-arrow">▲</span>
+  </button>
+
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <a href="#top" class="nav__logo">
+          <span class="nav__logo-mark" aria-hidden="true">N</span>
+          NovaMind
+        </a>
+        <p>A structured ecosystem engineered to augment independent introspection, learning pipelines, and technical research workflows.</p>
+      </div>
+      <div class="site-footer__col">
+        <span class="site-footer__heading">Navigation Systems</span>
+        <a href="#capabilities">Thinking Matrix</a>
+        <a href="#how-it-works">Workflow Engines</a>
+        <a href="#showcase">Product Sandbox UI</a>
+      </div>
+      <div class="site-footer__col">
+        <span class="site-footer__heading">Resources Links</span>
+        <a href="#top">Platform Documentation</a>
+        <a href="#top">Systems API Logs Matrix</a>
+        <a href="#top">Community Node Engine</a>
+      </div>
+      <div class="site-footer__col">
+        <span class="site-footer__heading">Legal Gateways</span>
+        <a href="#top">Data Encryption Privacy</a>
+        <a href="#top">Terms of Service Matrix</a>
+        <a href="#top">Regulatory Compliance Locks</a>
+      </div>
+      <div class="site-footer__col">
+        <span class="site-footer__heading">Social Spaces Hub</span>
+        <a href="#top">GitHub Repository</a>
+        <a href="#top">Discord Server Node</a>
+        <a href="#top">Technical Dev Journal</a>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      &copy; <span id="copyright-year-target">2026</span> NovaMind AI, Inc. Distributed under Educational License terms. Designed to maximize clear analytical execution.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
